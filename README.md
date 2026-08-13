@@ -47,3 +47,28 @@
 | 담당 | 등록 시스템, 위젯, 오프라인 동기화, Push 알림, 아키텍처 설계, 백엔드 |
 
 [App Store](https://apps.apple.com/app/%EC%9F%81%EC%97%AC/id6763179807) · [GitHub](https://github.com/JAENGYEO/JaengYeo) · [**상세 포트폴리오 보기 →**](projects/jaengyeo.md)
+
+---
+
+### Nightstand (나이트스탠드)
+
+> 읽는 사람의 수첩 — 회차별 독서 기록 + 재독 비교 iOS 앱
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat-square&logo=apple&logoColor=white)
+![RxSwift](https://img.shields.io/badge/RxSwift-B7178C?style=flat-square&logo=reactivex&logoColor=white)
+![SnapKit](https://img.shields.io/badge/SnapKit-00A98F?style=flat-square&logoColor=white)
+![CoreData](https://img.shields.io/badge/CoreData-147EFB?style=flat-square&logo=apple&logoColor=white)
+![CloudKit](https://img.shields.io/badge/CloudKit-3693F3?style=flat-square&logo=icloud&logoColor=white)
+![VisionKit](https://img.shields.io/badge/VisionKit-00B4D8?style=flat-square&logo=apple&logoColor=white)
+![Speech](https://img.shields.io/badge/Speech-5856D6?style=flat-square&logo=apple&logoColor=white)
+
+전 세계 도서를 검색해 서재로 모으고, 읽으며 떠오른 구절·감상을 OCR/텍스트/음성으로 캡처하고, 재독 시 달라진 감흥을 타임라인·나란히 비교·챕터 이동 시각화로 비교하는 독서 기록 앱입니다.
+
+| 항목 | 내용 |
+|------|------|
+| 기간 | 2026.06 ~ 진행 중 |
+| 팀 구성 | 1인 (기획/설계/개발/디자인) |
+| 담당 | 전체 (아키텍처 설계, UI 구현, API 연동, 테스트) |
+
+[GitHub](https://github.com/ybin4548/Nightstand) · [**상세 포트폴리오 보기 →**](projects/nightstand.md)
