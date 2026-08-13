@@ -257,6 +257,16 @@ return sessionSingle.flatMap { session in
 
 **결과**: 세션 유무에 관계없이 캡처 저장이 항상 동작
 
+### 10.5 GitHub Actions CI — Xcode 버전 호환 문제
+
+**문제**: push마다 자동으로 빌드+테스트를 돌리기 위해 GitHub Actions CI를 설정했으나, 프로젝트가 Xcode 26 beta(iOS 26.5)로 생성되어 CI 환경의 Xcode 16.4(iOS 18.5)에서 deployment target 불일치로 테스트 실행 불가
+
+**원인**: GitHub Actions의 macOS runner에 Xcode 26이 아직 제공되지 않음. deployment target을 오버라이드(16.0)하면 빌드는 되지만, iOS 26.5 전용 API를 사용하는 코드가 iOS 18.5 시뮬레이터에서 크래시
+
+**현재 대응**: CI 설정 파일(`.github/workflows/ci.yml`)과 GitHub Secrets(API 키)는 준비 완료. Xcode 26이 정식 릴리즈되어 GitHub Actions runner에 추가되면 즉시 활성화 가능
+
+**배운 점**: beta 버전 Xcode로 프로젝트를 시작하면 CI 환경과의 호환성 문제가 생길 수 있다. 정식 릴리즈 기준으로 deployment target을 설정하거나, self-hosted runner를 구성하는 방법을 고려해야 한다
+
 ---
 
 ## 11. 본인이 집중한 부분
@@ -309,4 +319,4 @@ AI에게 자유롭게 맡기면 일관성이 무너진다. 아키텍처 규칙, 
 |---|---|
 | **v1.5** | 서버리스 프록시로 API 키 은닉 + 응답 정규화, LLM 맞춤 추천, Markdown 독서 저널 내보내기 |
 | **v2** | 통계 대시보드(월별 완독·별점 분포), 알림/리마인더, 위젯 빠른 캡처, 소셜(친구 서재 공유) |
-| **품질** | 다크 모드 정식 지원, 앱 아이콘 제작, 앱스토어 출시 |
+| **품질** | GitHub Actions CI 활성화 (Xcode 26 정식 릴리즈 후), 다크 모드 정식 지원, 앱 아이콘 제작, 앱스토어 출시 |
